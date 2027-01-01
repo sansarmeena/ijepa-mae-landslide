@@ -1,0 +1,38 @@
+{
+  "source": "/mnt/projects/digeo/dgx/u0175/landslide_shards_v3",
+  "train_shards": 578,
+  "val_shards": 102,
+  "test_shards": 144,
+  "fractions": {
+    "p01": {
+      "train_shards": 6,
+      "first_shard": "ls_train_00010.tar",
+      "last_shard": "ls_train_00486.tar"
+    },
+    "p05": {
+      "train_shards": 29,
+      "first_shard": "ls_train_00010.tar",
+      "last_shard": "ls_train_00487.tar"
+    },
+    "p10": {
+      "train_shards": 58,
+      "first_shard": "ls_train_00010.tar",
+      "last_shard": "ls_train_00094.tar"
+    },
+    "p25": {
+      "train_shards": 145,
+      "first_shard": "ls_train_00010.tar",
+      "last_shard": "ls_train_00266.tar"
+    },
+    "p50": {
+      "train_shards": 289,
+      "first_shard": "ls_train_00010.tar",
+      "last_shard": "ls_train_00389.tar"
+    },
+    "p100": {
+      "train_shards": 578,
+      "first_shard": "ls_train_00010.tar",
+      "last_shard": "ls_train_00209.tar"
+    }
+  }
+}

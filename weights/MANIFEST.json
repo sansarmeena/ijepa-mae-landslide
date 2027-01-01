@@ -1,0 +1,66 @@
+{
+ "created": "2026-12-21 15:10:16",
+ "torch": "2.8.0+cu128",
+ "device": "cuda",
+ "format": ".safetensors",
+ "encoders": {
+  "ijepa_gpuh2165": {
+   "file": "ijepa_gpuh2165_encoder.safetensors",
+   "bytes": 3470269128,
+   "sha256": "1b52a0f478d304aa427a44d7376a347b700f95b776335cd63b8d3e9872289c3a",
+   "tensors": 389,
+   "params": 867557120,
+   "source_checkpoint": "/mnt/projects/digeo/dgx/u0175/trial14_ijepa/probe_ckpts/ijepa_gpuh2165.ckpt",
+   "source_md5": "a120698e9d926b72e40cce4558fd5d9f",
+   "dropped_unused_temporal_keys": 0,
+   "fingerprint_input": "torch.rand(2,3,512,512, generator=torch.Generator().manual_seed(0)), fp32, no TF32",
+   "fingerprint_stage_mean_std": [
+    [
+     0.018833,
+     0.46447
+    ],
+    [
+     0.025817,
+     0.59529
+    ],
+    [
+     0.102719,
+     2.719344
+    ],
+    [
+     0.077613,
+     6.286245
+    ]
+   ]
+  },
+  "mae_eff304k": {
+   "file": "mae_eff304k_encoder.safetensors",
+   "bytes": 3470269200,
+   "sha256": "64cf744d8e0d7e81c745d18a698ed0710363cb14d5c688b5262a97abbaf222ac",
+   "tensors": 389,
+   "params": 867557120,
+   "source_checkpoint": "/mnt/projects/digeo/dgx/u0175/ARCHIVE_MAEJEPA_PAPER_2026-09-30/02_checkpoints/MAE_eff304k__TABLE4_multiseed_and_controls__sha256_f091988d.ckpt",
+   "source_sha256": "f091988dca4bee5425160faf96b402d345937e89143c5daafb6ba37cd967e2e2",
+   "dropped_unused_temporal_keys": 432,
+   "fingerprint_input": "torch.rand(2,3,512,512, generator=torch.Generator().manual_seed(0)), fp32, no TF32",
+   "fingerprint_stage_mean_std": [
+    [
+     0.855443,
+     2.038661
+    ],
+    [
+     0.701872,
+     4.939562
+    ],
+    [
+     0.703609,
+     4.906819
+    ],
+    [
+     0.676216,
+     4.88186
+    ]
+   ]
+  }
+ }
+}

@@ -1,0 +1,63 @@
+{
+  "source": "/mnt/projects/digeo/dgx/u0175/landslide_shards",
+  "source_shards": {
+    "train": 764,
+    "val": 135
+  },
+  "source_pairs": {
+    "train": 381719,
+    "val": 67434
+  },
+  "tiles": 10464,
+  "polygon_tiles": 6620,
+  "test_blocks": [
+    "bx_128_by_810",
+    "bx_114_by_819",
+    "bx_120_by_817",
+    "bx_120_by_816",
+    "bx_129_by_813",
+    "bx_122_by_811",
+    "bx_128_by_813",
+    "bx_124_by_818",
+    "bx_112_by_821",
+    "bx_121_by_818",
+    "bx_117_by_818",
+    "bx_117_by_815",
+    "bx_127_by_810",
+    "bx_124_by_809",
+    "bx_122_by_812",
+    "bx_127_by_812",
+    "bx_127_by_811",
+    "bx_124_by_814",
+    "bx_118_by_818",
+    "bx_120_by_810",
+    "bx_123_by_812",
+    "bx_121_by_812"
+  ],
+  "test_polygon_tiles": 1071,
+  "test_polygon_tile_share": 0.16178247734138973,
+  "summary": {
+    "train": {
+      "tiles": 6940,
+      "pos_tiles": 4197,
+      "pairs": 288578
+    },
+    "test": {
+      "tiles": 1475,
+      "pos_tiles": 1071,
+      "pairs": 71621
+    },
+    "buffer_excluded": {
+      "tiles": 840,
+      "pos_tiles": 613,
+      "pairs": 38447
+    },
+    "val": {
+      "tiles": 1209,
+      "pos_tiles": 739,
+      "pairs": 50507
+    }
+  },
+  "rule": "6 km blocks of tile centres (EPSG:25832), MD5('bx_{col}_by_{row}') order, until >= 15 % of polygon tiles; buffer = non-test tiles with centre <= 1,200 m from a test-tile centre",
+  "index_seconds": 524
+}
